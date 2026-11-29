@@ -3,7 +3,8 @@ import re
 from playwright.sync_api import sync_playwright
 
 APPS = ["https://noor-portfolio-clinical-trial-assistant.streamlit.app",
-        "https://noor-portfolio-delivery-agent.streamlit.app"]
+        "https://noor-portfolio-delivery-agent.streamlit.app",
+        "https://noor-portfolio-feedback-checker.streamlit.app"]
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
